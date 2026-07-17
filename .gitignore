@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/hospital-management-system.zip
+scratch_screenshots/
+.streamlit/
+*.log
+.DS_Store
+Thumbs.db
+skills-lock.json
